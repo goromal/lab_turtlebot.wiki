@@ -91,3 +91,4 @@ Make sure these lines are there and that the IPaddress is correct. (The same one
 
 With all of this done, you are ready to setup the commanding computer.
 
+On to [Commanding Computer Software Setup](https://github.com/goromal/lab_turtlebot/wiki/Commanding-Computer-Software-Setup).
