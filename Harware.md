@@ -1,4 +1,4 @@
 # TurtleBot
 
-![turtle](/images/Front.JPG)
+![turtle](images/turtle.png)
 
