@@ -42,3 +42,4 @@ If you don't know your IP address, type `ifconfig` in a terminal and look at `in
 
 Now its time to have some fun!
 
+On to [Running Everything](https://github.com/goromal/lab_turtlebot/wiki/Running-Everything).
