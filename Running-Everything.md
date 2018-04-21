@@ -11,7 +11,7 @@ This assumes that you have already made sure your own workspace is being sourced
 
 This is all you should really need to do on the TurtleBot. This `roslaunch` commands, when working correctly, streams the RGBD image from the TurtleBot and listens to commands.
 
-The error message `Kobuki : malformed sub-payload detected.`. Shouldn't be an issue.
+The error message `Kobuki : malformed sub-payload detected.` shouldn't be an issue.
 
 ## Commanding Maching
 
