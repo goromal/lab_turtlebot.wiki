@@ -66,3 +66,4 @@ There are painted rocks for you to take to your workplace to remind you that you
 ![LiPo Charge](images/LiPoCharge.JPG)
 ![LiPo Settings](images/LiPoSettings.JPG)
 
+On to [TurtleBot Software Setup](https://github.com/goromal/lab_turtlebot/wiki/TurtleBot-Software-Setup).
