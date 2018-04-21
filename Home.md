@@ -11,3 +11,7 @@ If this is your first time using the Turtlebot, follow the wiki pages in this or
 
 ### Issues
 If any documentation is unclear or the code does not work properly, the quickest way to get it resolved is by posting an issue to this repository.
+
+If you have suggestions for improvement or want to help make this better, feel free to contact me.
+
+Michael Farrell: michaeldavidfarrell@gmail.com
